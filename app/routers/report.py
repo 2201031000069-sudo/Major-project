@@ -17,4 +17,4 @@ def pdf_report(owner: str, repo: str):
         pdf,
         media_type="application/pdf",
         headers={"Content-Disposition": "attachment; filename=report.pdf"}
-    )
+    ) 
